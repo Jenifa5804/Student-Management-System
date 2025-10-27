@@ -5,6 +5,10 @@ const connectDB = require("./config/db");
 const studentRoutes = require("./routes/studentRoutes");
 
 const app = express();
+app.get("/", (req, res) => {
+  res.send("🎉 Student Management System Backend is Running Successfully!");
+});
+
 connectDB();
 
 app.use(cors());
